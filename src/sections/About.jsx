@@ -1,7 +1,7 @@
 function About() {
   const skills = [
     { category: "Automation", items: ["Python", "Selenium", "REST APIs"] },
-    { category: "Backend", items: ["Flask", "SQLite", "MySQL"] },
+    { category: "Backend", items: ["FastAPI", "SQLite", "MySQL"] },
     { category: "Data / ML", items: ["Pandas", "Scikit-learn", "NumPy"] },
     { category: "Tools", items: ["SQL", "Git", "Google Sheets API"] },
   ];
